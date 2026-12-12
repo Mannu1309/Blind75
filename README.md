@@ -24,7 +24,7 @@ Tracking my progress as I work through all 75 problems.
 
 | # | Problem | Problems Solved |
 |---|---|---|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | ⬜ |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | ✅ |
 | 2 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | ⬜ |
 | 3 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | ⬜ |
 | 4 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | ⬜ |
